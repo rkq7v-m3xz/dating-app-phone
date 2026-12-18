@@ -1,0 +1,19 @@
+{
+  "latest": "1.4.2",
+  "tag": "v1.4.2",
+  "bundle": "bundle.js",
+  "sha256": "d20538a1405521758b9f809c7a558f9d385482dd5673897a7dc6b9b07248a09e",
+  "size": 2230923,
+  "minLoader": 1,
+  "card": "185c1a04c90dfd76",
+  "wb": {
+    "file": "worldbook.json",
+    "sha256": "bcba783dda60ee5df0b7de147cc16793501949e80f2d681a7040ccfcab1281ab"
+  },
+  "rx": {
+    "file": "regex.json",
+    "sha256": "56071e5e17f496cd2547c732026bc6296ac75d664ffc52702cdf2ed09d17fdcd"
+  },
+  "date": "2026-12-19",
+  "notes": "v1.4.2 起改成在线版：卡从 25MB 降到约 5MB，导入不会再卡死酒馆。头像和立绘改从网上读取，没网时显示名字首字。以后有新版，在手机「更多 → 版本与更新」里点一下就能更新，世界书里你自己改过的条目会保留。"
+}
